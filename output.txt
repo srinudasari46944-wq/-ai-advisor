@@ -1,0 +1,24 @@
+USER: I am a CSE AIML student. What should I learn?
+AI RESPONSE:
+ This is an example response for: I am a CSE AIML student. What should I learn?
+--------------------------------------------------
+USER: How do I prepare for cloud computing?
+AI RESPONSE:
+ This is an example response for: How do I prepare for cloud computing?
+--------------------------------------------------
+USER: Is cybersecurity a good field?
+AI RESPONSE:
+ This is an example response for: Is cybersecurity a good field?
+--------------------------------------------------
+USER: How can I improve my resume?
+AI RESPONSE:
+ This is an example response for: How can I improve my resume?
+--------------------------------------------------
+USER: I am from ECE. What are my options?
+AI RESPONSE:
+ This is an example response for: I am from ECE. What are my options?
+--------------------------------------------------
+USER: How can I switch from mechanical to IT?
+AI RESPONSE:
+ This is an example response for: How can I switch from mechanical to IT?
+--------------------------------------------------
